@@ -84,3 +84,37 @@ opencode plugin add @dietrichgebert/ponytail
 ---
 
 </details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Firefox
+
+<details>
+<summary>Select to view...</summary>
+
+| Preference | Value | Reason |
+|-|-|-|
+| devtools.chrome.enabled             | true  | Required to start the server  |
+| devtools.debugger.remote-enabled    | true  | Required to start the server  |
+| devtools.debugger.prompt-connection | false | Prevents "Allow" dialog popup |
+
+```bash
+firefox --start-debugger-server
+
+firefox --start-debugger-server 6000                  # TCP port
+firefox --start-debugger-server /tmp/ff.sock          # unix socket path (Linux/macOS)
+firefox --start-debugger-server ws://127.0.0.1:6000   # WebSocket (Firefox 55+)
+```
+
+</details>

@@ -40,17 +40,26 @@ opencode mcp add zai-vision --global \
   --env Z_AI_MODE=ZAI \
   -- npx -y @z_ai/mcp-server
 ```
+```bash
+opencode mcp remove zai-vision
+```
 - Web Search MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/search-mcp-server#opencode)
 ```bash
 opencode mcp add web-search-prime --global \
   --url https://api.z.ai/api/mcp/web_search_prime/mcp \
   --header "Authorization=Bearer $Z_AI_API_KEY"
 ```
+```bash
+opencode mcp remove web-search-prime
+```
 - Web Reader MCP server (remote) - [*Reference*](https://docs.z.ai/devpack/mcp/reader-mcp-server#opencode)
 ```bash
 opencode mcp add web-reader --global \
   --url https://api.z.ai/api/mcp/web_reader/mcp \
   --header "Authorization=Bearer $Z_AI_API_KEY"
+```
+```bash
+opencode mcp remove web-reader
 ```
 
 ---
@@ -61,6 +70,9 @@ opencode mcp add ida --global -- \
   "$HOME/.idapro/plugins/assist/bin/assist" \
   --mcp
 ```
+```bash
+opencode mcp remove ida
+```
 
 ---
 
@@ -70,6 +82,9 @@ sudo pacman -S nodejs npm
 ```
 ```bash
 opencode mcp add firefox-devtools --global -- npx -y firefox-devtools-mcp
+```
+```bash
+opencode mcp remove firefox-devtools
 ```
 
 ---

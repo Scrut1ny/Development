@@ -95,6 +95,9 @@ opencode mcp remove firefox-devtools
 ```bash
 opencode plugin add @dietrichgebert/ponytail
 ```
+```bash
+opencode plugin remove @dietrichgebert/ponytail
+```
 
 ---
 

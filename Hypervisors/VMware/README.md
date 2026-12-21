@@ -1,6 +1,9 @@
 - **General**
   - [https://evasions.checkpoint.com/](https://evasions.checkpoint.com/)
   - [https://r0ttenbeef.github.io/](https://r0ttenbeef.github.io/Deploy-Hidden-Virtual-Machine-For-VMProtections-Evasion-And-Dynamic-Analysis/)
+  - [https://secret.club/](https://secret.club/)
+    - [how-anti-cheats-detect-system-emulation.html](https://secret.club/2020/04/13/how-anti-cheats-detect-system-emulation.html)
+    - [battleye-hypervisor-detection.html](https://secret.club/2020/01/12/battleye-hypervisor-detection.html)
 - **VMware**
   - [https://sanbarrow.com/vmx.html](https://sanbarrow.com/vmx.html)
   - [https://sammwy.com/blog/hide-vm-from-detection](https://sammwy.com/blog/hide-vm-from-detection)
